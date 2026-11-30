@@ -1,6 +1,6 @@
 Just some Samurai Cats wallpapers, that I did with help of A.I
 -----------------------------------------------------------
-There are 175 pictures, as of 04th of November, 2026.
+There are 185 pictures, as of 30th of November, 2026.
 
 They are 2688x1536 pixels, so little bigger than 1440p.
 
